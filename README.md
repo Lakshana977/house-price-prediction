@@ -10,6 +10,6 @@ Results on a 20% validation split:
 - RMSE: 51,223
 - R²: 0.658
 
-![Actual vs predicted](actual_vs_predicted.png)
+![Actual vs predicted](actual_vs_predicted(1).png)
 
 Tools: Python, pandas, scikit-learn, matplotlib
